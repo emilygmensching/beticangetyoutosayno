@@ -1,0 +1,15 @@
+{
+  "name": "beticangetyoutosayno",
+  "local_port": 55942,
+  "entrypoint": "bun run dev",
+  "publish": {
+    "label": "beticangetyoutosayno",
+    "type": "http",
+    "entrypoint": "bun run prod",
+    "published_port": 54697,
+    "env": {
+      "NODE_ENV": "production",
+      "ZO_CLIENT_IDENTITY_TOKEN": "none"
+    }
+  }
+}
